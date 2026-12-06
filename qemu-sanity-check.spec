@@ -76,9 +76,9 @@ as %{name} except that this package does not depend on qemu or kernel.
 %prep
 %setup -q
 
-%patch4 -p1
+%patch 4 -p1
 
-%patch100 -p0
+%patch 100 -p0
 
 # Rerun autotools because the patches touch configure.ac and Makefile.am.
 autoreconf -i
