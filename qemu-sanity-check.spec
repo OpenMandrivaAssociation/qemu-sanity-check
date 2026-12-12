@@ -37,6 +37,7 @@ BuildRequires:   qemu-system-x86
 %endif
 
 BuildRequires:   kernel
+BuildRequires:   make
 
 %ifarch %{ix86} %{x86_64}
 Requires:        qemu-system-x86
